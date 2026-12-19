@@ -45,6 +45,14 @@ public class Repeating {
 		
 		System.out.println(Repeated);
 		
+		System.out.println("Palindrome\n");
+		
+		String word="level55";
+		
+		boolean check=word.equals(new StringBuilder(word).reverse().toString());
+		
+		System.out.println(check);
+		
 		
 		
 		
