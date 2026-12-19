@@ -1,6 +1,9 @@
 package com.jtc.practice;
 
 import java.util.List;
+import java.util.Map;
+import java.util.function.Function;
+import java.util.stream.Collectors;
 
 public class Repeating {
 
@@ -32,9 +35,15 @@ public class Repeating {
 				.filter(e->"aeiou".indexOf(e)<=-1).toList();
 		System.out.println(Conso);
 		
-		System.out.println("\n");
+		System.out.println("Character Repeated\n");
+		
+		String lang="java";
+		
+		Map<Character, Long>Repeated=lang.chars().mapToObj(c->(char)c)
+				.collect(Collectors.groupingBy(Function.identity(),Collectors.counting()));
 		
 		
+		System.out.println(Repeated);
 		
 		
 		
