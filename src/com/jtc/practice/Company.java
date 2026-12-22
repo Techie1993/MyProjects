@@ -100,6 +100,22 @@ public class Company {
 		Data.add(new Delloite(7,"Nova",85000,"Sales",4));
 		
 		
+		System.out.println("Average salary\n");
+		
+	Map<String, Double>Avg=Data.stream()
+			.collect(Collectors.groupingBy(Delloite::getEdept,Collectors.averagingInt(Delloite::getEsal)));
+	
+	System.out.println(Avg);
+	
+	System.out.println("Total salary departmentwise\n");
+		
+     Map<String, Integer>Total=Data.stream()
+    		 .collect(Collectors.groupingBy(Delloite::getEdept,Collectors.summingInt(Delloite::getEsal)));
+     
+     System.out.println(Total);
+		
+		
+		
 		System.out.println("Grouping employees Department wise\n");
 		
 		Map<String, List<Delloite>>Group=Data.stream()
