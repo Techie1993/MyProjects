@@ -178,7 +178,39 @@ public class Company {
 		System.out.println(digit);
 		System.out.println(spec);
 		
+		
+		String org="HCL";
+		
+		char tar='L';    char rem='G';
+		StringBuilder SB=new StringBuilder();
+		
+		for(int i=0;i<=org.length()-1;i++) {
+			char ch=org.charAt(i);
 			
+			if(ch==tar) {
+				SB.append(rem);
+			}else {
+				SB.append(ch);
+			}
+		}
+		
+		System.out.println(SB);
+		
+		System.out.println("\n");
+		
+		String comps[]= {"HCL","TCS","Capg","Delloite","Genpact"};
+		
+		  
+		
+		
+		for(int i=0;i<=comps.length-1;i++) {
+			if(comps[i].equals("Genpact")) {
+				comps[i]="Birlasoft";
+			}
+		}
+		
+		System.out.println(Arrays.toString(comps));
+		
 		
 	}
 }
